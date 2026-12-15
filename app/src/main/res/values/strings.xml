@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">AboRaHaF Ai</string>
+    <string name="app_subtitle">منصة الذكاء الاصطناعي الشاملة</string>
+
+    <!-- Navigation -->
+    <string name="nav_chat">المحادثة</string>
+    <string name="nav_tools">كل الأدوات</string>
+    <string name="nav_vision">الصور</string>
+    <string name="nav_saved">المحفوظات</string>
+
+    <!-- Auth Screen -->
+    <string name="auth_title">مرحباً بك في AboRaHaF Ai</string>
+    <string name="auth_subtitle">منصة ذكاء اصطناعي شاملة تجمع الدردشة غير المحدودة، أدوات الكتابة والبرمجة والترجمة والتعليم، وتوليد وتحليل الصور.</string>
+    <string name="auth_feature_chat">أسئلة وإجابات مستمرة ومحفوظة عبر أجهزتك</string>
+    <string name="auth_feature_tools">16 أداة ذكاء اصطناعي متخصصة في مكان واحد</string>
+    <string name="auth_feature_vision">توليد وتعديل وتحليل الصور واستخراج النصوص</string>
+    <string name="auth_google_button">تسجيل الدخول عبر Google</string>
+    <string name="auth_signing_in">جاري تسجيل الدخول...</string>
+    <string name="sign_out">تسجيل الخروج</string>
+
+    <!-- Top Bar & Actions -->
+    <string name="new_chat">محادثة جديدة</string>
+    <string name="toggle_theme">تبديل المظهر</string>
+    <string name="copy_text">نسخ النص</string>
+    <string name="copied_feedback">تم نسخ النص</string>
+    <string name="speak_text">استماع صوتي</string>
+    <string name="stop_speaking">إيقاف الصوت</string>
+    <string name="voice_input">سؤال صوتي</string>
+    <string name="continue_answer">أكمل وفصّل أكثر</string>
+    <string name="save_to_cloud">حفظ في السحابة</string>
+    <string name="saved_feedback">تم الحفظ في سحابتك</string>
+    <string name="delete_item">حذف</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="send_message">إرسال</string>
+    <string name="attach_image">إرفاق صورة</string>
+    <string name="remove_image">إزالة الصورة</string>
+
+    <!-- Chat Empty State & Prompts -->
+    <string name="chat_welcome_title">أنا المهندس وليد أبو رهف</string>
+    <string name="chat_welcome_subtitle">اسألني بلا حدود في أي مجال، تكلّم بالصوت، أرفق صوراً، أو اختر بداية سريعة.</string>
+    <string name="chat_input_hint">اسأل أي سؤال غير محدود هنا...</string>
+    <string name="ai_thinking">جاري التفكير...</string>
+    <string name="no_saved_conversations">لا توجد محادثات محفوظة بعد.</string>
+
+    <!-- Starter Prompts -->
+    <string name="starter_1_title">خطة إنتاجية</string>
+    <string name="starter_1_prompt">صمّم لي خطة يومية عملية لزيادة الإنتاجية وتنظيم الوقت بين العمل والراحة.</string>
+    <string name="starter_2_title">تعرّف على المساعد</string>
+    <string name="starter_2_prompt">من أنت وكيف يمكنك مساعدتي؟</string>
+    <string name="starter_3_title">رسالة احترافية</string>
+    <string name="starter_3_prompt">اكتب لي بريدًا إلكترونيًا احترافيًا لطلب اجتماع عمل لعرض فكرة مشروع تقني جديد.</string>
+    <string name="starter_4_title">تطوير وبرمجة</string>
+    <string name="starter_4_prompt">اقترح 3 أفكار تطبيقات مبتكرة تحل مشكلات حقيقية مع خطة التنفيذ التقنية.</string>
+
+    <!-- Tools Categories & Studio -->
+    <string name="tools_header_title">استوديو الذكاء الاصطناعي الشامل</string>
+    <string name="tools_header_subtitle">جميع أدوات الكتابة، الترجمة، البرمجة، التعليم، البحث والأعمال في مكان واحد</string>
+    <string name="tools_search_hint">ابحث عن أي أداة ذكاء اصطناعي...</string>
+    <string name="cat_all">الكل</string>
+    <string name="cat_writing">الكتابة والمحتوى</string>
+    <string name="cat_languages">اللغات والترجمة</string>
+    <string name="cat_coding">البرمجة والتقنية</string>
+    <string name="cat_study">التعليم والبحث</string>
+    <string name="cat_business">الأعمال والتسويق</string>
+
+    <!-- All 16 AI Tools -->
+    <string name="tool_summarize">التلخيص الذكي</string>
+    <string name="tool_summarize_desc">استخلاص الفكرة والنتائج الرئيسية</string>
+    <string name="tool_writer">الكاتب الإبداعي</string>
+    <string name="tool_writer_desc">صياغة مقالات وقصص ومحتوى متكامل</string>
+    <string name="tool_proofread">التدقيق اللغوي والصياغة</string>
+    <string name="tool_proofread_desc">تصحيح الأخطاء وتحسين الأسلوب</string>
+    <string name="tool_email">كاتب البريد والخطابات</string>
+    <string name="tool_email_desc">صياغة رسائل رسمية ومقنعة</string>
+    <string name="tool_social">محتوى السوشيال ميديا</string>
+    <string name="tool_social_desc">منشورات وسيناريوهات فيديو جذابة</string>
+    <string name="tool_translate">المترجم الفوري الشامل</string>
+    <string name="tool_translate_desc">ترجمة دقيقة لعشرات اللغات</string>
+    <string name="tool_language_tutor">مدرب اللغات والمحادثة</string>
+    <string name="tool_language_tutor_desc">تعلّم القواعد والمفردات والنطق</string>
+    <string name="tool_code">مهندس البرمجة والأفكار</string>
+    <string name="tool_code_desc">كتابة الأكواد وحل المشكلات التقنية</string>
+    <string name="tool_debug">فاحص ومصلح الأكواد</string>
+    <string name="tool_debug_desc">اكتشاف الأخطاء وتحسين الأداء</string>
+    <string name="tool_prompt_eng">مهندس الأوامر (Prompts)</string>
+    <string name="tool_prompt_eng_desc">تحويل أفكارك إلى أوامر احترافية</string>
+    <string name="tool_tutor">المعلّم وحلّال المسائل</string>
+    <string name="tool_tutor_desc">شرح الدروس والرياضيات خطوة بخطوة</string>
+    <string name="tool_quiz">مولّد الاختبارات والملخصات</string>
+    <string name="tool_quiz_desc">إنشاء أسئلة ومراجعة تفاعلية</string>
+    <string name="tool_research">الباحث والمحلل العميق</string>
+    <string name="tool_research_desc">بحث وتحليل مقارن للموضوعات</string>
+    <string name="tool_business">مخطط المشاريع والجدوى</string>
+    <string name="tool_business_desc">خطط عمل ونماذج ربحية</string>
+    <string name="tool_marketing">خبير التسويق والإعلانات</string>
+    <string name="tool_marketing_desc">حملات وإعلانات وعبارات بيعية</string>
+    <string name="tool_cv">السيرة الذاتية والمقابلات</string>
+    <string name="tool_cv_desc">تطوير السيرة ومحاكاة المقابلات</string>
+
+    <string name="tool_input_hint">اكتب النص، السؤال، الكود، أو الفكرة هنا...</string>
+    <string name="tool_run_action">تشغيل الأداة</string>
+    <string name="tool_result_title">النتيجة</string>
+    <string name="summary_key_points">النقاط الرئيسية</string>
+    <string name="summary_time_saved">الوقت الموفّر</string>
+
+    <!-- Vision & Image Gen Screen -->
+    <string name="vision_header_title">استوديو الصور الذكي</string>
+    <string name="vision_header_subtitle">تحليل الصور واستخراج النصوص، أو توليد وتعديل الصور بالذكاء الاصطناعي</string>
+    <string name="vision_tab_analyze">تحليل الصور</string>
+    <string name="vision_tab_generate">توليد وتعديل الصور</string>
+    <string name="vision_pick_image">اختر صورة من المعرض</string>
+    <string name="vision_change_image">تغيير الصورة</string>
+    <string name="vision_analyze_button">تحليل الصورة</string>
+    <string name="vision_custom_hint">سؤال إضافي حول الصورة (اختياري)...</string>
+    <string name="vision_empty_prompt">اضغط لاختيار صورة والبدء في تحليلها</string>
+    <string name="image_gen_prompt_hint">صف الصورة التي تريد إنشاءها أو التعديل المطلوب...</string>
+    <string name="image_gen_button">توليد الصورة</string>
+    <string name="image_gen_loading">جاري رسم وتوليد الصورة (قد يستغرق 30-60 ثانية)...</string>
+    <string name="image_gen_optional_ref">إرفاق صورة مرجعية للتعديل عليها (اختياري)</string>
+    <string name="image_gen_edit_this">تعديل هذه الصورة</string>
+
+    <!-- Saved Library Screen -->
+    <string name="saved_header_title">مكتبتي السحابية</string>
+    <string name="saved_header_subtitle">المحادثات والملخصات والنتائج المحفوظة في حسابك</string>
+    <string name="saved_section_conversations">المحادثات المحفوظة</string>
+    <string name="saved_section_notes">النتائج والأدوات المحفوظة</string>
+    <string name="saved_empty_notes">احفظ أي نتيجة من الأدوات الذكية أو استوديو الصور لتظهر هنا.</string>
+
+    <!-- Errors -->
+    <string name="error_empty_response">لم يرجع النموذج أي نص، يرجى المحاولة مرة أخرى.</string>
+    <string name="error_timeout">انتهت مهلة الاتصال بالخادم، يرجى المحاولة مرة أخرى.</string>
+    <string name="error_generic">تعذّر إتمام الطلب الآن. تأكد من اتصالك وحاول مجدداً.</string>
+    <string name="error_cloud_load">تعذّر تحميل البيانات السحابية.</string>
+</resources>

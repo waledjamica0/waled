@@ -1,0 +1,6 @@
+{
+  "name": "AboRaHaF Ai",
+  "description": "تطبيق ذكاء اصطناعي متكامل للدردشة الذكية، تحليل الصور، الكتابة الإبداعية، التلخيص والترجمة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
